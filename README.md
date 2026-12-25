@@ -51,70 +51,70 @@ The core **incident management and alerting software market** is estimated at ro
 
 ## 🛠️ Open-Source GitHub Projects
 
-- **[Uptime Kuma (`louislam/uptime-kuma`)](https://github.com/louislam/uptime-kuma)** [![GitHub stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
+- **[Uptime Kuma (`louislam/uptime-kuma`)](https://github.com/louislam/uptime-kuma)** [![GitHub_Stars](https://img.shields.io/github/stars/louislam/uptime-kuma?style=social&color=white)](https://github.com/louislam/uptime-kuma/stargazers)  
   MIT-licensed self-hosted monitoring and alerting tool supporting HTTP(s), TCP, Ping, DNS, Push/Heartbeat, and Docker checks with 90+ notification providers.
 
-- **[Grafana Alerting (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
+- **[Grafana Alerting (`grafana/grafana`)](https://github.com/grafana/grafana)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers)  
   AGPL-3.0 unified multi-datasource alert rules, contact points, and notification policies across Prometheus, Loki, SQL, and CloudWatch.
 
-- **[Novu (`novuhq/novu`)](https://github.com/novuhq/novu)** [![GitHub stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
+- **[Novu (`novuhq/novu`)](https://github.com/novuhq/novu)** [![GitHub_Stars](https://img.shields.io/github/stars/novuhq/novu?style=social&color=white)](https://github.com/novuhq/novu/stargazers)  
   MIT-licensed open-source notification infrastructure orchestrating multi-channel digesting, user preferences, and fallback delivery across SMS, push, email, and chat.
 
-- **[ntfy (`binwiederhier/ntfy`)](https://github.com/binwiederhier/ntfy)** [![GitHub stars](https://img.shields.io/github/stars/binwiederhier/ntfy?style=social&color=white)](https://github.com/binwiederhier/ntfy/stargazers)  
+- **[ntfy (`binwiederhier/ntfy`)](https://github.com/binwiederhier/ntfy)** [![GitHub_Stars](https://img.shields.io/github/stars/binwiederhier/ntfy?style=social&color=white)](https://github.com/binwiederhier/ntfy/stargazers)  
   Apache-2.0 / GPL-2.0 self-hosted HTTP-based pub-sub notification server written in Go with native Android and iOS apps capable of bypassing Do-Not-Disturb for critical alerts.
 
-- **[Apprise (`caronc/apprise`)](https://github.com/caronc/apprise)** [![GitHub stars](https://img.shields.io/github/stars/caronc/apprise?style=social&color=white)](https://github.com/caronc/apprise/stargazers)  
+- **[Apprise (`caronc/apprise`)](https://github.com/caronc/apprise)** [![GitHub_Stars](https://img.shields.io/github/stars/caronc/apprise?style=social&color=white)](https://github.com/caronc/apprise/stargazers)  
   BSD-2-Clause universal Python notification library and microservice gateway routing alerts simultaneously to 100+ platforms (Slack, Discord, Telegram, Teams, Twilio SMS, Email, ntfy).
 
-- **[Gotify (`gotify/server`)](https://github.com/gotify/server)** [![GitHub stars](https://img.shields.io/github/stars/gotify/server?style=social&color=white)](https://github.com/gotify/server/stargazers)  
+- **[Gotify (`gotify/server`)](https://github.com/gotify/server)** [![GitHub_Stars](https://img.shields.io/github/stars/gotify/server?style=social&color=white)](https://github.com/gotify/server/stargazers)  
   MIT-licensed lightweight self-hosted push notification server written in Go featuring a clean web UI, WebSocket real-time streaming, and native Android push notifications.
 
-- **[Gatus (`TwiN/gatus`)](https://github.com/TwiN/gatus)** [![GitHub stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
+- **[Gatus (`TwiN/gatus`)](https://github.com/TwiN/gatus)** [![GitHub_Stars](https://img.shields.io/github/stars/TwiN/gatus?style=social&color=white)](https://github.com/TwiN/gatus/stargazers)  
   Apache-2.0 automated developer-oriented health dashboard and alerting engine written in Go evaluating HTTP, ICMP, TCP, and DNS endpoints with configurable threshold alerts.
 
-- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
+- **[Keep (`keephq/keep`)](https://github.com/keephq/keep)** [![GitHub_Stars](https://img.shields.io/github/stars/keephq/keep?style=social&color=white)](https://github.com/keephq/keep/stargazers)  
   Apache-2.0 open-source AIOps and alert management platform deduplicating, correlating, and enriching alerts across Prometheus, Datadog, Sentry, and Grafana into YAML workflows.
 
-- **[Healthchecks (`healthchecks/healthchecks`)](https://github.com/healthchecks/healthchecks)** [![GitHub stars](https://img.shields.io/github/stars/healthchecks/healthchecks?style=social&color=white)](https://github.com/healthchecks/healthchecks/stargazers)  
+- **[Healthchecks (`healthchecks/healthchecks`)](https://github.com/healthchecks/healthchecks)** [![GitHub_Stars](https://img.shields.io/github/stars/healthchecks/healthchecks?style=social&color=white)](https://github.com/healthchecks/healthchecks/stargazers)  
   BSD-3-Clause self-hosted cron job and background task monitoring service (Cronitor alternative) alerting teams via Slack, Telegram, SMS, voice, and webhooks when expected pings miss deadlines.
 
-- **[Prometheus Alertmanager (`prometheus/alertmanager`)](https://github.com/prometheus/alertmanager)** [![GitHub stars](https://img.shields.io/github/stars/prometheus/alertmanager?style=social&color=white)](https://github.com/prometheus/alertmanager/stargazers)  
+- **[Prometheus Alertmanager (`prometheus/alertmanager`)](https://github.com/prometheus/alertmanager)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus/alertmanager?style=social&color=white)](https://github.com/prometheus/alertmanager/stargazers)  
   Apache-2.0 CNCF industry-standard alert router handling grouping, deduplication, inhibition (suppressing downstream alerts during root-cause outages), silencing, and webhook dispatch.
 
-- **[OneUptime (`oneuptime/oneuptime`)](https://github.com/oneuptime/oneuptime)** [![GitHub stars](https://img.shields.io/github/stars/oneuptime/oneuptime?style=social&color=white)](https://github.com/oneuptime/oneuptime/stargazers)  
+- **[OneUptime (`oneuptime/oneuptime`)](https://github.com/oneuptime/oneuptime)** [![GitHub_Stars](https://img.shields.io/github/stars/oneuptime/oneuptime?style=social&color=white)](https://github.com/oneuptime/oneuptime/stargazers)  
   Apache-2.0 all-in-one observability, synthetic alerting, on-call duty rotation, multi-channel paging, incident management, and status page platform.
 
-- **[Zabbix (`zabbix/zabbix`)](https://github.com/zabbix/zabbix)** [![GitHub stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
+- **[Zabbix (`zabbix/zabbix`)](https://github.com/zabbix/zabbix)** [![GitHub_Stars](https://img.shields.io/github/stars/zabbix/zabbix?style=social&color=white)](https://github.com/zabbix/zabbix/stargazers)  
   GPL-2.0 enterprise monitoring suite featuring multi-step escalation actions, dependency-based alert suppression, and custom media scripts.
 
-- **[Cabot (`arachnys/cabot`)](https://github.com/arachnys/cabot)** [![GitHub stars](https://img.shields.io/github/stars/arachnys/cabot?style=social&color=white)](https://github.com/arachnys/cabot/stargazers)  
+- **[Cabot (`arachnys/cabot`)](https://github.com/arachnys/cabot)** [![GitHub_Stars](https://img.shields.io/github/stars/arachnys/cabot?style=social&color=white)](https://github.com/arachnys/cabot/stargazers)  
   MIT-licensed self-hosted Python/Django infrastructure monitoring and incident alerting service supporting Twilio telephone calls, SMS, Slack, and email escalations.
 
-- **[Grafana OnCall OSS (`grafana/oncall`)](https://github.com/grafana/oncall)** [![GitHub stars](https://img.shields.io/github/stars/grafana/oncall?style=social&color=white)](https://github.com/grafana/oncall/stargazers)  
+- **[Grafana OnCall OSS (`grafana/oncall`)](https://github.com/grafana/oncall)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/oncall?style=social&color=white)](https://github.com/grafana/oncall/stargazers)  
   AGPL-3.0 developer-friendly on-call and alert routing engine featuring alert deduplication, multi-step escalation chains, Slack/Telegram/SMS/phone alerts, and iOS/Android apps.
 
-- **[Robusta (`robusta-dev/robusta`)](https://github.com/robusta-dev/robusta)** [![GitHub stars](https://img.shields.io/github/stars/robusta-dev/robusta?style=social&color=white)](https://github.com/robusta-dev/robusta/stargazers)  
+- **[Robusta (`robusta-dev/robusta`)](https://github.com/robusta-dev/robusta)** [![GitHub_Stars](https://img.shields.io/github/stars/robusta-dev/robusta?style=social&color=white)](https://github.com/robusta-dev/robusta/stargazers)  
   MIT-licensed Kubernetes alert enrichment and automation engine intercepting Prometheus alerts to attach pod logs, Grafana graphs, and AI root-cause insights directly inside Slack alerts.
 
-- **[GoAlert (`target/goalert`)](https://github.com/target/goalert)** [![GitHub stars](https://img.shields.io/github/stars/target/goalert?style=social&color=white)](https://github.com/target/goalert/stargazers)  
+- **[GoAlert (`target/goalert`)](https://github.com/target/goalert)** [![GitHub_Stars](https://img.shields.io/github/stars/target/goalert?style=social&color=white)](https://github.com/target/goalert/stargazers)  
   Apache-2.0 open-source on-call scheduling, automated escalation, and multi-channel paging system (voice calls, SMS, Slack, webhooks) built in Go by Target.
 
-- **[Karma (`prymitive/karma`)](https://github.com/prymitive/karma)** [![GitHub stars](https://img.shields.io/github/stars/prymitive/karma?style=social&color=white)](https://github.com/prymitive/karma/stargazers)  
+- **[Karma (`prymitive/karma`)](https://github.com/prymitive/karma)** [![GitHub_Stars](https://img.shields.io/github/stars/prymitive/karma?style=social&color=white)](https://github.com/prymitive/karma/stargazers)  
   Apache-2.0 alert dashboard and aggregation UI uniting multiple Prometheus Alertmanager clusters with smart label grouping, silence management, and noise filtering.
 
-- **[Alerta (`alerta/alerta`)](https://github.com/alerta/alerta)** [![GitHub stars](https://img.shields.io/github/stars/alerta/alerta?style=social&color=white)](https://github.com/alerta/alerta/stargazers)  
+- **[Alerta (`alerta/alerta`)](https://github.com/alerta/alerta)** [![GitHub_Stars](https://img.shields.io/github/stars/alerta/alerta?style=social&color=white)](https://github.com/alerta/alerta/stargazers)  
   Apache-2.0 distributed monitoring alert aggregator consolidating and deduplicating events from Nagios, Zabbix, Prometheus, Sentry, and webhooks into a unified console.
 
-- **[elastalert2 (`jertel/elastalert2`)](https://github.com/jertel/elastalert2)** [![GitHub stars](https://img.shields.io/github/stars/jertel/elastalert2?style=social&color=white)](https://github.com/jertel/elastalert2/stargazers)  
+- **[elastalert2 (`jertel/elastalert2`)](https://github.com/jertel/elastalert2)** [![GitHub_Stars](https://img.shields.io/github/stars/jertel/elastalert2?style=social&color=white)](https://github.com/jertel/elastalert2/stargazers)  
   Apache-2.0 Python framework querying Elasticsearch and OpenSearch logs to trigger real-time anomaly, spike, and flatline alerts.
 
-- **[kwatch (`abahmed/kwatch`)](https://github.com/abahmed/kwatch)** [![GitHub stars](https://img.shields.io/github/stars/abahmed/kwatch?style=social&color=white)](https://github.com/abahmed/kwatch/stargazers)  
+- **[kwatch (`abahmed/kwatch`)](https://github.com/abahmed/kwatch)** [![GitHub_Stars](https://img.shields.io/github/stars/abahmed/kwatch?style=social&color=white)](https://github.com/abahmed/kwatch/stargazers)  
   Apache-2.0 lightweight Go Kubernetes event watcher monitoring clusters in real time for `CrashLoopBackOff`, `OOMKilled`, and pod failures with instant Slack/Teams/Telegram alerts.
 
-- **[Prometheus-msteams (`prometheus-msteams/prometheus-msteams`)](https://github.com/prometheus-msteams/prometheus-msteams)** [![GitHub stars](https://img.shields.io/github/stars/prometheus-msteams/prometheus-msteams?style=social&color=white)](https://github.com/prometheus-msteams/prometheus-msteams/stargazers)  
+- **[Prometheus-msteams (`prometheus-msteams/prometheus-msteams`)](https://github.com/prometheus-msteams/prometheus-msteams)** [![GitHub_Stars](https://img.shields.io/github/stars/prometheus-msteams/prometheus-msteams?style=social&color=white)](https://github.com/prometheus-msteams/prometheus-msteams/stargazers)  
   Apache-2.0 lightweight Go webhook adapter formatting Alertmanager payloads into rich interactive cards for Microsoft Teams.
 
-- **[Shoutrrr (`nicholas-fedor/shoutrrr`)](https://github.com/nicholas-fedor/shoutrrr)** [![GitHub stars](https://img.shields.io/github/stars/nicholas-fedor/shoutrrr?style=social&color=white)](https://github.com/nicholas-fedor/shoutrrr/stargazers)  
+- **[Shoutrrr (`nicholas-fedor/shoutrrr`)](https://github.com/nicholas-fedor/shoutrrr)** [![GitHub_Stars](https://img.shields.io/github/stars/nicholas-fedor/shoutrrr?style=social&color=white)](https://github.com/nicholas-fedor/shoutrrr/stargazers)  
   MIT-licensed Go notification library and CLI unifying alert delivery across Slack, Discord, Telegram, Microsoft Teams, Gotify, Pushover, Matrix, and SMTP via URLs.
 
 ## ⭐ Star History
